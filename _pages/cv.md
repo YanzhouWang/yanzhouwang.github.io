@@ -17,6 +17,11 @@ Education
 
 Work experience
 ======
+* Research Scientist, Boston University, 2026
+  * Supervisors: Dr. Tommaso Ranzani, Dr. Sheila Russo
+  * Technical leadership and project administration to the BU team under the ARPA-H AIR program
+
+  
 * Postdoctoral Associate, Boston University, 2025
   * Supervisor: Dr. Tommaso Ranzani
   * End-to-end learning and policy training framework integrating differentiable simulation with model-based reinforcement learning
